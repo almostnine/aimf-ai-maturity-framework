@@ -1,8 +1,17 @@
-# AIMF® (AI Maturity Framework)
+# AIMF®, the AI Maturity Framework
 
-**AIMF (AI Maturity Framework) by Marco Di Santo** is a framework for taking enterprise AI from pilots to production. It assesses where an organization actually stands on a nine-level scale, from active resistance to agentic operations, and turns that assessment into step 1 of an AI implementation roadmap. Built from field deployments.
+**AIMF, the AI Maturity Framework by Marco Di Santo** is a framework for taking enterprise AI from pilots to production. It assesses where an organization actually stands on a nine-level scale, from active resistance to agentic operations, and turns that assessment into step 1 of an AI implementation roadmap. Built from field deployments.
 
-This repository is the public reference for the framework, plus two working tools:
+This repository is the official public specification.
+
+Published writing on AIMF, the AI Maturity Framework, lives on Operational AI:
+
+- [Your AI Implementation Roadmap Starts From a Level Nobody Checked](https://marcosnewsletter.substack.com/p/ai-implementation-roadmap-starting-level)
+- [Your People Did Not Wait for Your AI Rollout](https://marcosnewsletter.substack.com/p/shadow-ai-approved-tools-first)
+- [Your AI Maturity Assessment Ends in a Score. It Should End in a Decision.](https://marcosnewsletter.substack.com/p/maturity-scores-decisions)
+- [17 AI Maturity Frameworks Exist. None of Them Work. Here's Why.](https://marcosnewsletter.substack.com/p/ai-maturity-frameworks-comparison)
+
+This repository also includes two working tools:
 
 - [AI implementation roadmap template](ai-implementation-roadmap-template.md), the document the assessment feeds into
 - [Self-assessment checklist](self-assessment-checklist.md), a quick AI maturity assessment you can run in one meeting
