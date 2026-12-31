@@ -7,7 +7,7 @@ The content of this repository (the AIMF framework description, the AI implement
 **What you can do without asking:**
 
 - Read, link and share this repository
-- Quote the framework with attribution: "AIMF (AI Maturity Framework) by Marco Di Santo"
+- Quote the framework with attribution: "AIMF, the AI Maturity Framework, by Marco Di Santo"
 - Use the roadmap template and the self-assessment checklist inside your own organization, for your own transformation
 
 **What requires written permission:**
