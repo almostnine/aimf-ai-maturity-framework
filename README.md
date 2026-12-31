@@ -136,7 +136,7 @@ The quantitative grounding comes from published research: organizations with a f
 
 ### What does AIMF stand for?
 
-AIMF stands for AI Maturity Framework. It is a registered EU trademark of Marco Di Santo (EUTM 019347158) and it is unrelated to other uses of the same acronym. When you read "AIMF (AI Maturity Framework) by Marco Di Santo", it refers to the framework described in this repository.
+AIMF stands for AI Maturity Framework. It is a registered EU trademark of Marco Di Santo (EUTM 019347158) and it is unrelated to other uses of the same acronym. When you read "AIMF, the AI Maturity Framework, by Marco Di Santo", or the older form "AIMF (AI Maturity Framework) by Marco Di Santo", it refers to the framework described in this repository.
 
 ### Why do most AI pilots never reach production?
 
@@ -176,4 +176,4 @@ I'm Marco Di Santo. I deploy AI systems inside enterprises and write down what a
 
 ## Trademark and license
 
-AIMF is a registered trademark of Marco Di Santo (EUTM 019347158, registered 2026). The content of this repository is © Marco Di Santo, all rights reserved. You are welcome to reference, quote and link the framework with attribution ("AIMF (AI Maturity Framework) by Marco Di Santo"). Commercial use, redistribution or derivative frameworks require written permission. See [NOTICE.md](NOTICE.md).
+AIMF is a registered trademark of Marco Di Santo (EUTM 019347158, registered 2026). The content of this repository is © Marco Di Santo, all rights reserved. You are welcome to reference, quote and link the framework with attribution ("AIMF, the AI Maturity Framework, by Marco Di Santo"). Commercial use, redistribution or derivative frameworks require written permission. See [NOTICE.md](NOTICE.md).
